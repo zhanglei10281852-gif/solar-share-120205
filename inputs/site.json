@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "S1": {
+      "solarMeter": "S-PV",
+      "gridMeter": "S-GR",
+      "maxGridW": 900,
+      "dailyGridLimitWh": 900
+    },
+    "S2": {
+      "solarMeter": "S2-PV",
+      "gridMeter": "S2-GR",
+      "maxGridW": 0,
+      "dailyGridLimitWh": 0
+    }
+  },
+  "meters": {
+    "S-PV": {
+      "mode": "counter",
+      "modulusWh": 10000,
+      "errorWh": 1
+    },
+    "S-GR": {
+      "mode": "interval",
+      "errorWh": 2
+    },
+    "M7": {
+      "mode": "counter",
+      "modulusWh": 1000,
+      "errorWh": 2
+    },
+    "M8": {
+      "mode": "interval",
+      "errorWh": 2
+    },
+    "M9": {
+      "mode": "counter",
+      "modulusWh": 1000,
+      "errorWh": 1
+    }
+  },
+  "leases": {
+    "R7": {
+      "source": "S1",
+      "meter": "M7",
+      "controller": "C7",
+      "grid": true,
+      "levelW": [
+        0,
+        650,
+        1100
+      ]
+    },
+    "R8": {
+      "source": "S1",
+      "meter": "M8",
+      "controller": "C8",
+      "grid": false,
+      "levelW": [
+        0,
+        100,
+        350
+      ]
+    },
+    "R9": {
+      "source": "S2",
+      "meter": "M9",
+      "controller": "C9",
+      "grid": false,
+      "levelW": [
+        0,
+        180,
+        500
+      ]
+    }
+  },
+  "prices": {
+    "solarCentsPerKWh": 22,
+    "gridCentsPerKWh": 71
+  },
+  "requests": {
+    "Q7": {
+      "lease": "R7",
+      "powerW": 1100,
+      "start": [
+        35460,
+        35490
+      ],
+      "durationS": 300,
+      "breakable": false
+    },
+    "Q8": {
+      "lease": "R8",
+      "powerW": 350,
+      "start": [
+        35560,
+        35790
+      ],
+      "durationS": 120,
+      "breakable": true
+    }
+  }
+}

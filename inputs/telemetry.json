@@ -1,0 +1,161 @@
+{
+  "events": [
+    {
+      "receivedAt": 35440,
+      "device": "S-PV",
+      "type": "counter",
+      "payload": {
+        "epoch": "sp2",
+        "at": 35440,
+        "Wh": 9980
+      }
+    },
+    {
+      "receivedAt": 35452,
+      "device": "M7",
+      "type": "counter",
+      "payload": {
+        "epoch": "7a",
+        "at": 35452,
+        "Wh": 995,
+        "lease": "R7"
+      }
+    },
+    {
+      "receivedAt": 35465,
+      "device": "C7",
+      "type": "applied",
+      "payload": {
+        "lease": "R7",
+        "request": "Q7",
+        "version": "c11",
+        "powerW": 1100
+      }
+    },
+    {
+      "receivedAt": 35480,
+      "device": "S-PV",
+      "type": "counter",
+      "payload": {
+        "epoch": "sp2",
+        "at": 35480,
+        "Wh": 3
+      }
+    },
+    {
+      "receivedAt": 35518,
+      "device": "M7",
+      "type": "counter",
+      "payload": {
+        "epoch": "7a",
+        "at": 35518,
+        "Wh": 16,
+        "lease": "R7"
+      }
+    },
+    {
+      "receivedAt": 35524,
+      "device": "S-PV",
+      "type": "output",
+      "payload": {
+        "at": 35523,
+        "powerW": [
+          320,
+          460
+        ],
+        "horizonS": 65
+      }
+    },
+    {
+      "receivedAt": 35529,
+      "device": "C7",
+      "type": "received",
+      "payload": {
+        "lease": "R7",
+        "request": "Q7",
+        "version": "c12",
+        "powerW": 650
+      }
+    },
+    {
+      "receivedAt": 35534,
+      "device": "site",
+      "type": "detach",
+      "payload": {
+        "meter": "M7",
+        "epoch": "7a",
+        "lease": "R7",
+        "at": 35530
+      }
+    },
+    {
+      "receivedAt": 35543,
+      "device": "S-GR",
+      "type": "interval",
+      "payload": {
+        "id": "g11",
+        "from": 35502,
+        "to": 35542,
+        "Wh": 12
+      }
+    },
+    {
+      "receivedAt": 35546,
+      "device": "M8",
+      "type": "interval",
+      "payload": {
+        "id": "m82",
+        "from": 35510,
+        "to": 35544,
+        "Wh": 3,
+        "lease": "R8"
+      }
+    },
+    {
+      "receivedAt": 35558,
+      "device": "site",
+      "type": "attach",
+      "payload": {
+        "meter": "M9",
+        "epoch": "9b",
+        "lease": "R7",
+        "at": 35554,
+        "baselineWh": 2
+      }
+    },
+    {
+      "receivedAt": 35583,
+      "device": "M7",
+      "type": "counter",
+      "payload": {
+        "epoch": "7a",
+        "at": 35525,
+        "Wh": 18,
+        "lease": "R7"
+      }
+    },
+    {
+      "receivedAt": 35613,
+      "device": "M9",
+      "type": "counter",
+      "payload": {
+        "epoch": "9b",
+        "at": 35598,
+        "Wh": 11,
+        "lease": "R7"
+      }
+    },
+    {
+      "receivedAt": 35630,
+      "device": "S-GR",
+      "type": "interval",
+      "payload": {
+        "id": "g11.r2",
+        "replaces": "g11",
+        "from": 35502,
+        "to": 35542,
+        "Wh": 9
+      }
+    }
+  ]
+}
