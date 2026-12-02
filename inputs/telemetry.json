@@ -146,6 +146,19 @@
       }
     },
     {
+      "receivedAt": 35620,
+      "device": "S-PV",
+      "type": "output",
+      "payload": {
+        "at": 35619,
+        "powerW": [
+          1130,
+          1250
+        ],
+        "horizonS": 75
+      }
+    },
+    {
       "receivedAt": 35630,
       "device": "S-GR",
       "type": "interval",
